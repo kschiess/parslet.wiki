@@ -1,0 +1,9 @@
+h2. Branch overview
+
+| master  | latest development version, should always run well. Might include bugfixes that are not released yet. |
+| tuning   | contains a rewrite of parts of the engine; the goal is to make everything really fast for 1.1. Tests / Code might break. |
+
+h2. Roadmap
+
+| 1.1        | Our goal is to gain at least 3 orders of magnitude in execution speed while maintaining code complexity at the current level. |
+| beyond  | Inline Transformations? Support for column oriented languages? ... | 
