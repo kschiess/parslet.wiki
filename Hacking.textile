@@ -6,5 +6,5 @@ h2. Branch overview
 h2. Roadmap
 
 | 1.1        | Our goal is to gain at least 3 orders of magnitude in execution speed while maintaining code complexity at the current level. *REACHED* |
-| 1.2        | Probably: All pieces of input get line information. More speedups? |
+| 1.2        | Probably: All pieces of input get line information. More speedups? *REACHED* |
 | beyond  | Inline Transformations? Support for column oriented languages? ... | 
