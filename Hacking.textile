@@ -1,10 +1,3 @@
-h2. Branch overview
+h2. Obvious patches that we'll probably refuse
 
-| master  | latest development version, should always run well. Might include bugfixes that are not released yet. |
-| optimizer | an experiment with code that will eventually get merged. I might rebase this ever so often. Tell me if you want to contribute. |
-
-h2. Roadmap
-
-| 1.1        | Our goal is to gain at least 3 orders of magnitude in execution speed while maintaining code complexity at the current level. *REACHED* |
-| 1.2        | Probably: All pieces of input get line information. More speedups? *REACHED* |
-| beyond  | Inline Transformations? Support for column oriented languages? ... | 
+* *Left recursion* Parslet doesn't do left recursion now and probably never will. We don't think it makes parsers easier to write; and it certainly makes them harder to understand. Besides, there are other problems as Laurence Tratt "points out":http://tratt.net/laurie/research/publications/html/tratt__direct_left_recursive_parsing_expression_grammars/. 
