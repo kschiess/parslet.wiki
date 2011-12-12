@@ -1,3 +1,9 @@
+h2. State of the 'master' branch
+
+Travis-CI will show you if the tests on master should pass: "parslet@travis-ci":http://travis-ci.org/#!/kschiess/parslet/builds
+
+We mostly try to maintain tests in working order. Sometimes the moving around of code will break stuff - unfinished features and such. In this case you should go back to the last travis build. 
+
 h2. Obvious patches that we'll probably refuse
 
 * *Left recursion* Parslet doesn't do left recursion now and probably never will. We don't think it makes parsers easier to write; and it certainly makes them harder to understand. Besides, there are other problems as Laurence Tratt "points out":http://tratt.net/laurie/research/publications/html/tratt__direct_left_recursive_parsing_expression_grammars/. 
