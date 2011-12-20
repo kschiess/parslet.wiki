@@ -7,3 +7,17 @@ We mostly try to maintain tests in working order. Sometimes the moving around of
 h2. Obvious patches that we'll probably refuse
 
 * *Left recursion* Parslet doesn't do left recursion now and probably never will. We don't think it makes parsers easier to write; and it certainly makes them harder to understand. Besides, there are other problems as Laurence Tratt "points out":http://tratt.net/laurie/research/publications/html/tratt__direct_left_recursive_parsing_expression_grammars/. 
+
+h2. How to submit a pull request
+
+* Write specs
+
+* If you introduce new functionality, ask around. Is it even a good idea? Do others think so as well? The proper channels here would be the mailing list and IRC.
+
+* Think about the API. It easier to sell a feature if it looks nice. 
+
+* Make a compelling example. 'Life or death'-kind of example, not 'Nice to have'. 
+
+h2. Ongoing Work
+
+* kschiess is working on a VM-based parser engine. If it turns out to be faster, this might stay and be released. Otherwise it's just an experiment. 
