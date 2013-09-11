@@ -2,7 +2,7 @@
 
 ## Why is parslet slow?
 
-Parslet is written in Ruby. Also, it tries very hard to be a traceable parsing engine - it produces useful parse errors. This means that if you need a complex parser that will parse millions of lines in miliseconds, parslet is not your tool. 
+Parslet is written in Ruby. Also, it tries very hard to be a traceable parsing engine - it produces useful parse errors. This means that if you need a complex parser that will parse millions of lines in miliseconds, parslet is not your tool. Use C or something. 
 
 If you have a simple parser that needs to go fast, take a look at `Parslet::Accelerator`. (and also the [optimized ERB](https://github.com/kschiess/parslet/blob/master/example/optimized_erb.rb) sample) With this tool, you can keyhole optimize your parser to go faster, while keeping the explicit description of your language that a well written parser provides. 
 
