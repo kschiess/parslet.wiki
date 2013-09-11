@@ -1,4 +1,6 @@
 Welcome to the parslet wiki. Most documentation can be found on the 
 "parslet website":http://kschiess.github.com/parslet.
 
+Here's the parslet "FAQ":/kschiess/parslet/wiki/FAQ!
+
 If you want to get involved, please look at "Hacking":/kschiess/parslet/wiki/Hacking.
