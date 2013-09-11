@@ -19,7 +19,3 @@ h2. How to submit a pull request
 * Make a compelling example. 'Life or death'-kind of example, not 'Nice to have'. 
 
 "Don't 'Push' your Pull Requests":http://www.igvita.com/2011/12/19/dont-push-your-pull-requests/
-
-h2. Ongoing Work
-
-* kschiess is working on a VM-based parser engine. If it turns out to be faster, this might stay and be released. Otherwise it's just an experiment. 
