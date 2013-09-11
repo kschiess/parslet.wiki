@@ -1,4 +1,6 @@
-# How can I influence the parse tree (intermediary tree)?
+# FAQ
+
+## How can I influence the parse tree (intermediary tree)?
 
 You have very limited options for influencing the output of `parser#parse`. The only thing you can do is add your `.as(...)` marks in strategic places. This is intentional, parslet is opinionated that way. 
 
