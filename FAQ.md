@@ -1,5 +1,13 @@
 # Parsing
 
+## Why is parslet slow?
+
+Parslet is written in Ruby. Also, it tries very hard to be a traceable parsing engine - it produces useful parse errors. This means that if you need a complex parser that will parse millions of lines in miliseconds, parslet is not your tool. 
+
+If you have a simple parser that needs to go fast, take a look at `Parslet::Accelerator`. (and also the [optimized ERB](https://github.com/kschiess/parslet/blob/master/example/optimized_erb.rb) sample) With this tool, you can keyhole optimize your parser to go faster. 
+
+If you have a complex parser for small inputs, you should be fine. You still might have a look at the accelerator engine, but not until you have a working prototype. 
+
 ## How can I influence the parse tree (intermediary tree)?
 
 You have very limited options for influencing the output of `parser#parse`. The only thing you can do is add your `.as(...)` marks in strategic places. This is intentional, parslet is opinionated that way. 
