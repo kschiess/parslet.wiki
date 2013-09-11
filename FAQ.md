@@ -4,9 +4,11 @@
 
 Parslet is written in Ruby. Also, it tries very hard to be a traceable parsing engine - it produces useful parse errors. This means that if you need a complex parser that will parse millions of lines in miliseconds, parslet is not your tool. 
 
-If you have a simple parser that needs to go fast, take a look at `Parslet::Accelerator`. (and also the [optimized ERB](https://github.com/kschiess/parslet/blob/master/example/optimized_erb.rb) sample) With this tool, you can keyhole optimize your parser to go faster. 
+If you have a simple parser that needs to go fast, take a look at `Parslet::Accelerator`. (and also the [optimized ERB](https://github.com/kschiess/parslet/blob/master/example/optimized_erb.rb) sample) With this tool, you can keyhole optimize your parser to go faster, while keeping the explicit description of your language that a well written parser provides. 
 
 If you have a complex parser for small inputs, you should be fine. You still might have a look at the accelerator engine, but not until you have a working prototype. 
+
+And if your parser is trivial and the input is small - why are you using parslet at all?
 
 ## How can I influence the parse tree (intermediary tree)?
 
