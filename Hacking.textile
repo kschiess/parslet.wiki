@@ -8,6 +8,7 @@ h2. Obvious patches that we'll probably refuse
 
 * *Left recursion* Parslet doesn't do left recursion now and probably never will. We don't think it makes parsers easier to write; and it certainly makes them harder to understand. Besides, there are other problems as Laurence Tratt "points out":http://tratt.net/laurie/research/publications/html/tratt__direct_left_recursive_parsing_expression_grammars/. 
 * *Replacing Blankslate with BasicObject*: We hold the opinion that they're not the same at all. Discuss.
+* *New Atoms*: Most new atoms implement nice-to-haves, but we'd like parslet to be minimal, not comprehensive. Is your atom really something every language designer needs? Or is it just something your project needs?
 
 h2. How to submit a pull request
 
